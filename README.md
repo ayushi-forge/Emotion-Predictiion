@@ -6,7 +6,6 @@ A deep learning web app that reads a sentence and scores it across six emotions:
 
 > The demo runs on Render's free plan, so it sleeps when idle. The first load can take up to a minute while the server wakes up and the model loads.
 
-![Undertone screenshot](docs/screenshot.png)
 
 ## Features
 
